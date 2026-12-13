@@ -1,0 +1,7 @@
+*.parquet
+*.csv
+log.txt
+run.bat
+.env
+.ipynb_checkpoints/
+__pycache__/
